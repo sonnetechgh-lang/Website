@@ -184,7 +184,8 @@ main { overflow-x: clip; }
 .field-error { margin: 0; font-size: 14px; color: #B91C1C; }
 .booking-form .button { width: 100%; }
 .booking-form .button[disabled] { opacity: .7; cursor: wait; }
-.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Not rendered, so browser and password-manager autofill never fill it (bots reading the HTML still do). */
+.honeypot { display: none; }
 .form-status { margin: 0; font-size: 15px; }
 .form-status:empty { display: none; }
 .form-status.ok { padding: 12px 14px; border-radius: var(--radius); background: #ECFDF5; border: 1px solid #BBF7D0; color: #166534; font-weight: 600; }

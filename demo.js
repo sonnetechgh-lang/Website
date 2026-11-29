@@ -120,10 +120,11 @@
     // Deep links such as demo.html#products open that view directly.
     function showLinkedView() {
         const linked = location.hash.slice(1)
-        if ([...navItems].some((b) => b.dataset.view === linked)) showView(linked)
+        if (![...navItems].some((b) => b.dataset.view === linked)) return
+        showView(linked)
+        closeDrawer()
+        window.scrollTo({ top: 0 })
     }
-    showLinkedView()
-    window.addEventListener('hashchange', showLinkedView)
 
     const drawerToggle = document.getElementById('demo-drawer-toggle')
     const drawer = document.getElementById('demo-sidebar')
@@ -141,6 +142,8 @@
     })
     drawerBackdrop.addEventListener('click', closeDrawer)
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer() })
+    showLinkedView()
+    window.addEventListener('hashchange', showLinkedView)
 
     /* ---------- helpers ---------- */
     const todayRange = () => {
