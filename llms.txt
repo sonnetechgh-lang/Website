@@ -19,8 +19,8 @@ Retail shops and mini marts, supermarkets, pharmacies and chemical shops, veteri
 ## Links
 
 - [Homepage](https://www.sonnetghana.com/): overview, features, a step-by-step sale walkthrough and FAQ
-- [POS system](https://www.sonnetghana.com/pos-system): checkout, payment methods, customer credit, receipts and reports
-- [Inventory management](https://www.sonnetghana.com/inventory): products, batches, expiry dates and stock alerts
+- [POS system](https://www.sonnetghana.com/pos-system): checkout, payment methods, customer credit, receipts, reports and a POS FAQ
+- [Inventory management](https://www.sonnetghana.com/inventory): products, batches, expiry dates, stock alerts and an inventory FAQ
 - [Industries](https://www.sonnetghana.com/industries): retail, supermarkets, pharmacies, veterinary, wholesale, restaurants, agriculture, plus anonymised examples of systems delivered
 - [About](https://www.sonnetghana.com/about): the company, how it works and contact details
 - [Interactive demo](https://www.sonnetghana.com/demo): the working Sonnet POS interface with fictional sample data
