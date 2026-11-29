@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sonnet POS Demo: Interactive POS &amp; Inventory System | Sonnet Solutions</title>
+    <title>Sonnet POS Demo: Interactive POS &amp; Inventory System</title>
     <meta name="description"
         content="Interactive demo of the Sonnet POS and management system. Explore sales, inventory, customers, credit and reports using fictional sample data.">
     <meta name="robots" content="index, follow">
@@ -25,6 +25,50 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="demo.css">
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.sonnetghana.com/demo#webpage",
+   "url": "https://www.sonnetghana.com/demo",
+   "name": "Sonnet POS interactive demo",
+   "description": "A working demo of Sonnet POS with fictional sample data: dashboard, products and stock, checkout with cash, Mobile Money and credit, receipts and reports.",
+   "inLanguage": "en",
+   "dateModified": "2026-11-29",
+   "isPartOf": {
+    "@id": "https://www.sonnetghana.com/#website"
+   },
+   "about": {
+    "@id": "https://www.sonnetghana.com/#sonnet-pos"
+   },
+   "primaryImageOfPage": "https://www.sonnetghana.com/assets/demo/og-dashboard.jpg",
+   "breadcrumb": {
+    "@id": "https://www.sonnetghana.com/demo#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.sonnetghana.com/demo#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.sonnetghana.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Interactive demo",
+     "item": "https://www.sonnetghana.com/demo"
+    }
+   ]
+  }
+ ]
+}
+    </script>
 </head>
 
 <body class="demo-body">
@@ -59,7 +103,7 @@
 
         <div class="demo-topbar">
             <div class="demo-topbar-inner">
-                <a class="demo-brand" href="index.html" target="_top"><img src="LOGO/sonnet-mark.png" alt="Sonnet Solutions"><strong>Demo Retail Store</strong></a>
+                <a class="demo-brand" href="/" target="_top"><img src="LOGO/sonnet-mark.png" alt="Sonnet Solutions"><strong>Demo Retail Store</strong></a>
                 <div class="demo-top-actions">
                     <span class="demo-icon" aria-hidden="true">◐</span>
                     <div class="demo-user"><strong>Demo Operator</strong><span>Administrator</span></div>
@@ -83,13 +127,13 @@
                         <p id="dash-date" class="view-date"></p>
                     </header>
                     <div class="kpi-grid">
-                        <div class="kpi kpi-blue"><span class="k">Total Products</span><strong class="v" id="kpi-products">—</strong><span class="s">View Products ›</span></div>
-                        <div class="kpi kpi-gold"><span class="k">Low Stock Items</span><strong class="v" id="kpi-low">—</strong><span class="s">View Products ›</span></div>
-                        <div class="kpi kpi-red"><span class="k">Out of Stock</span><strong class="v" id="kpi-out">—</strong><span class="s">View Products ›</span></div>
-                        <div class="kpi kpi-green"><span class="k">Today's Sales</span><strong class="v" id="kpi-sales">—</strong><span class="s">View Reports ›</span></div>
-                        <div class="kpi kpi-purple"><span class="k">Outstanding Credit</span><strong class="v" id="kpi-credit">—</strong><span class="s">Demo balances ›</span></div>
-                        <div class="kpi kpi-orange"><span class="k">Supplier Debt</span><strong class="v">GH₵ 0.00</strong><span class="s">Demo value ›</span></div>
-                        <div class="kpi kpi-cyan"><span class="k">Expenditure (This Month)</span><strong class="v">GH₵ 0.00</strong><span class="s">Demo value ›</span></div>
+                        <a class="kpi kpi-blue" href="#products"><span class="k">Total Products</span><strong class="v" id="kpi-products">—</strong><span class="s">View Products ›</span></a>
+                        <a class="kpi kpi-gold" href="#products"><span class="k">Low Stock Items</span><strong class="v" id="kpi-low">—</strong><span class="s">View Products ›</span></a>
+                        <a class="kpi kpi-red" href="#products"><span class="k">Out of Stock</span><strong class="v" id="kpi-out">—</strong><span class="s">View Products ›</span></a>
+                        <a class="kpi kpi-green" href="#reports"><span class="k">Today's Sales</span><strong class="v" id="kpi-sales">—</strong><span class="s">View Reports ›</span></a>
+                        <a class="kpi kpi-purple" href="#reports"><span class="k">Outstanding Credit</span><strong class="v" id="kpi-credit">—</strong><span class="s">View Reports ›</span></a>
+                        <div class="kpi kpi-orange"><span class="k">Supplier Debt</span><strong class="v">GH₵ 0.00</strong><span class="s">Available on request</span></div>
+                        <div class="kpi kpi-cyan"><span class="k">Expenditure (This Month)</span><strong class="v">GH₵ 0.00</strong><span class="s">Available on request</span></div>
                     </div>
                     <div class="dash-cols">
                         <div class="panel">

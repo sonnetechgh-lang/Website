@@ -165,6 +165,7 @@ if (bookingForm) {
             bookingForm.reset()
             setStatus('ok', 'Thank you. We’ve received your request and will call you shortly to arrange your walkthrough.')
         } catch (err) {
+            console.warn('Booking form send failed:', err.message)
             setStatus('error', 'Sorry, your request didn’t send. ' + fallback)
         } finally {
             submit.disabled = false
